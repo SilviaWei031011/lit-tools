@@ -2,7 +2,7 @@
 
 帮助文学系学生从作家、作品或研究主题出发，跨来源寻找文献线索，了解**本次检索样本**的研究分布。
 
-**在线使用：[打开 LitTools](https://littools-literary-search.proud-mite-6410.chatgpt.site)**
+**在线使用：[打开 LitTools](https://littools-literary-search.qrong.chatgpt.site)**
 
 公开版无需安装或登录。输入 `Virginia Woolf`、`鲁迅`、`Beloved memory` 等关键词，选择来源即可检索。
 
