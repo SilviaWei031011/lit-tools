@@ -295,7 +295,7 @@
   },
   {
     "name": "@cloudflare/workers-types",
-    "version": "5.20260801.1",
+    "version": "5.20260905.1",
     "license": "MIT OR Apache-2.0",
     "developmentOnly": true,
     "repository": "https://github.com/cloudflare/workerd"
