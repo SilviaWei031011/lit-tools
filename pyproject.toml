@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=83.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "littools"
+version = "0.2.0"
+description = "Cross-source bibliographic discovery for literary research"
+authors = [{ name = "QronG" }, { name = "LitTools contributors" }]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.32.4,<3", "PyYAML>=6.0.2,<7"]
+
+[project.optional-dependencies]
+web = ["gradio>=6.0,<7", "pandas>=2.2,<3"]
+dev = ["pytest>=9.0.3,<10", "build>=1.2,<2"]
+
+[project.scripts]
+littools = "littools.cli:main"
+
+[tool.setuptools]
+py-modules = ["config_loader"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["littools*", "fetchers*", "utils*", "notes"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/python"]

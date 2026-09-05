@@ -1,0 +1,2 @@
+# One authoritative dependency declaration lives in pyproject.toml.
+-e .

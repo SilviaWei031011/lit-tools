@@ -1,0 +1,30 @@
+# Private configuration and runtime data
+config.yaml
+.env
+.env.*
+!.env.example
+.dev.vars
+outputs/
+notes/generated/
+notes/literature_review.md
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-*/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+# Web and tooling
+node_modules/
+dist/
+.next/
+.vinext/
+.wrangler/
+*.tsbuildinfo
+*.log
+# Local deployment artifacts
+*.tar.gz
+.DS_Store

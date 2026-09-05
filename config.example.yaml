@@ -1,0 +1,30 @@
+# Example configuration for the unified LLM backend system
+# Copy this file to config.yaml and fill in your keys/models as needed.
+
+llm:
+  # Available backends: local, openai, deepseek
+  backend: local
+
+  # Local backend (e.g., LM Studio, Ollama-compatible API)
+  local:
+    base_url: "http://localhost:1234/v1"
+    model: "lmstudio-community/Meta-Llama-3-8B-Instruct-GGUF"
+    # Optional request parameters
+    temperature: 0.7
+    max_tokens: 1024
+
+  # OpenAI backend
+  openai:
+    api_key: ""   # Fill your OpenAI API key here
+    base_url: "https://api.openai.com/v1"
+    model: "gpt-4o-mini"
+    temperature: 0.7
+    max_tokens: 1024
+
+  # DeepSeek backend (optional)
+  deepseek:
+    api_key: ""   # Fill your DeepSeek API key here
+    base_url: "https://api.deepseek.com/v1"
+    model: "deepseek-chat"
+    temperature: 0.7
+    max_tokens: 1024
