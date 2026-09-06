@@ -12,20 +12,20 @@ The web layer was initialized using OpenAI's `@openai/create-sites` 0.3.0 templa
 
 The complete locked JavaScript dependency inventory is in `docs/DEPENDENCIES.json`; `package-lock.json` is authoritative for versions. The inventory includes package license declarations, not a legal certification. Packages distributed in node_modules retain their upstream LICENSE/NOTICE files. If redistributing a bundle or container containing dependency code, retain applicable notices, including those required by transitive dependencies. `public/third-party-licenses.txt` contains notices from the locked JavaScript packages for the deployed application.
 
-| Software | Main upstream license | Official source |
-| --- | --- | --- |
-| React / React DOM | MIT | https://github.com/facebook/react/blob/main/LICENSE |
-| Vinext | MIT | https://github.com/cloudflare/vinext |
-| Shadcn UI | MIT | https://github.com/shadcn-ui/ui/blob/main/LICENSE.md |
-| Base UI | MIT | https://github.com/mui/base-ui/blob/master/LICENSE |
-| Lucide | ISC | https://github.com/lucide-icons/lucide/blob/main/LICENSE |
-| Vite | MIT | https://github.com/vitejs/vite/blob/main/LICENSE |
-| Tailwind CSS | MIT | https://github.com/tailwindlabs/tailwindcss/blob/main/LICENSE |
-| Requests | Apache-2.0 | https://github.com/psf/requests/blob/main/LICENSE |
-| PyYAML | MIT | https://github.com/yaml/pyyaml/blob/main/LICENSE |
-| Gradio / gradio-client (optional) | Apache-2.0 | https://github.com/gradio-app/gradio |
-| pandas (optional) | BSD-3-Clause | https://github.com/pandas-dev/pandas/blob/main/LICENSE |
-| setuptools / wheel (build) | MIT | https://github.com/pypa/setuptools ; https://github.com/pypa/wheel |
+| Software                          | Main upstream license | Official source                                                    |
+| --------------------------------- | --------------------- | ------------------------------------------------------------------ |
+| React / React DOM                 | MIT                   | https://github.com/facebook/react/blob/main/LICENSE                |
+| Vinext                            | MIT                   | https://github.com/cloudflare/vinext                               |
+| Shadcn UI                         | MIT                   | https://github.com/shadcn-ui/ui/blob/main/LICENSE.md               |
+| Base UI                           | MIT                   | https://github.com/mui/base-ui/blob/master/LICENSE                 |
+| Lucide                            | ISC                   | https://github.com/lucide-icons/lucide/blob/main/LICENSE           |
+| Vite                              | MIT                   | https://github.com/vitejs/vite/blob/main/LICENSE                   |
+| Tailwind CSS                      | MIT                   | https://github.com/tailwindlabs/tailwindcss/blob/main/LICENSE      |
+| Requests                          | Apache-2.0            | https://github.com/psf/requests/blob/main/LICENSE                  |
+| PyYAML                            | MIT                   | https://github.com/yaml/pyyaml/blob/main/LICENSE                   |
+| Gradio / gradio-client (optional) | Apache-2.0            | https://github.com/gradio-app/gradio                               |
+| pandas (optional)                 | BSD-3-Clause          | https://github.com/pandas-dev/pandas/blob/main/LICENSE             |
+| setuptools / wheel (build)        | MIT                   | https://github.com/pypa/setuptools ; https://github.com/pypa/wheel |
 
 The original prototype mentioned `openai`, `huggingface-hub` and RapidFuzz. The current core uses Requests for local OpenAI-compatible calls and conservative deduplication, so these are not independent core dependencies; optional Gradio can still bring Hugging Face dependencies transitively. They retain their own licenses when installed.
 
@@ -53,6 +53,32 @@ Optional bibliographic data is provided by **Semantic Scholar**, using its Graph
 - Graph API: https://www.semanticscholar.org/product/api
 - Graph API license: https://www.semanticscholar.org/product/api/license
 - Separate dataset terms (do not conflate with Graph API): https://api.semanticscholar.org/license/
+
+### OpenAIRE Graph
+
+Bibliographic metadata is provided by **OpenAIRE Graph** under **CC BY 4.0**. LitTools normalizes selected fields, omits abstracts and full text, and merges duplicate bibliographic records while retaining source provenance. No affiliation or endorsement is implied. Attribution, this normalization notice and the license link are included in exported records; the website also links to the license. Aggregated upstream content retains any applicable underlying rights.
+
+- License: https://creativecommons.org/licenses/by/4.0/
+- Licensing / required attribution: https://graph.openaire.eu/faq
+- API terms: https://graph.openaire.eu/docs/apis/terms/
+- Documentation: https://graph.openaire.eu/docs/apis/graph-api/
+
+### DOAJ
+
+DOAJ **article metadata** is supplied under CC0. This does not relicense the articles themselves, nor does it conflate article metadata with DOAJ's separate journal-metadata conditions. LitTools retains source attribution and original article links, discards abstracts before responding to the browser, and does not mirror full texts. The discovery API's rate and deep-pagination restrictions are respected within the per-isolate limits described in DEPLOYMENT.md.
+
+- Terms and conditions: https://doaj.org/terms/
+- Metadata reuse: https://doaj.org/docs/faq/
+- Official API documentation source: https://github.com/DOAJ/doaj/blob/develop/portality/templates-v2/public/api/v4/includes/_extra_docs.html
+
+### Original-site links and user imports
+
+Google Scholar, MLA International Bibliography, JSTOR, Project MUSE, CNKI, Wanfang, VIP, the National Center for Philosophy and Social Sciences Documentation, and ProQuest are **external discovery links**, not automated data providers in this version. Original access and subscription rules apply. Google Scholar's help does not offer bulk access; LitTools does not scrape search pages, bypass robot controls or use an unofficial proxy to obtain them. Users can manually export their own citation files and import standard RIS / BibTeX locally in the browser. Only bibliographic fields are retained; original source terms still apply to those records. Imported materials are not uploaded, bundled or published by the app.
+
+- Google Scholar help: https://scholar.google.com/intl/en/scholar/help.html
+- Google Scholar robots: https://scholar.google.com/robots.txt
+
+The benchmark includes short bibliographic facts and links to authoritative publication pages, not copied article text. The machine-readable report includes normalized sample metadata; OpenAIRE attribution and its CC BY 4.0 license apply to OpenAIRE-derived metadata in that report too. It is not relicensed by this repository's MIT code license.
 
 ## Scope of the review
 

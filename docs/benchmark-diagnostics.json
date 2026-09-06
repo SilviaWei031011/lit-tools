@@ -1,0 +1,68 @@
+{
+  "date": "2026-09-06T11:53:14.215Z",
+  "results": [
+    {
+      "id": "morrison-memory-2012",
+      "diagnostic": "Exact published title in Crossref title search",
+      "doi": "10.1080/18125441.2012.747759",
+      "found": true,
+      "status": "ok",
+      "firstTitles": [
+        {
+          "title": "Reading historical embodiment and memory in Toni Morrison'sBeloved: a literary application of anthropologist Mary Douglas's two bodies theory",
+          "doi": "10.1080/18125441.2012.747759"
+        },
+        {
+          "title": "Reading Paradigms, Toni Morrison,Beloved",
+          "doi": "10.1080/02564719808530204"
+        },
+        {
+          "title": "Toni Morrison: Beloved",
+          "doi": "10.1007/978-1-137-04191-3_15"
+        }
+      ]
+    },
+    {
+      "id": "morrison-trauma-2021",
+      "diagnostic": "Exact published title in Crossref title search",
+      "doi": "10.1017/9781108763691.007",
+      "found": false,
+      "status": "ok",
+      "firstTitles": [
+        {
+          "title": "Toni Morrison’s Beloved",
+          "doi": "10.4324/9781315052052-3"
+        },
+        {
+          "title": "Trauma and Narrative in Toni Morrison’s Beloved",
+          "doi": "10.47948/efad.1408982"
+        },
+        {
+          "title": "Toni Morrison’s Beloved:",
+          "doi": "10.29173/jjs69s"
+        }
+      ]
+    },
+    {
+      "id": "kafka-abjection-2019",
+      "diagnostic": "Exact published title in Crossref title search",
+      "doi": "10.1080/10436928.2019.1673022",
+      "found": true,
+      "status": "ok",
+      "firstTitles": [
+        {
+          "title": "Aspects of Abjection in Kafka’sThe Metamorphosis",
+          "doi": "10.1080/10436928.2019.1673022"
+        },
+        {
+          "title": "Kafka’s the Metamorphosis",
+          "doi": "10.1080/00144940.1985.11483866"
+        },
+        {
+          "title": "The techne of Kafka’s Metamorphosis",
+          "doi": "10.5040/9781350101371.ch-011"
+        }
+      ]
+    }
+  ]
+}

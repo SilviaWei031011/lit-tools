@@ -1,0 +1,1048 @@
+{
+  "date": "2026-09-06T11:51:09.714Z",
+  "environment": "local direct API",
+  "sources": [
+    "crossref",
+    "openaire",
+    "doaj",
+    "openalex"
+  ],
+  "pageSize": 50,
+  "pagesPerSource": 2,
+  "results": [
+    {
+      "input": {
+        "query": "Toni Morrison",
+        "work": "Beloved",
+        "topic": "trauma",
+        "sources": [
+          "crossref",
+          "openaire",
+          "doaj",
+          "openalex"
+        ]
+      },
+      "records": 272,
+      "reports": [
+        {
+          "key": "crossref:0",
+          "source": "crossref",
+          "variant": 0,
+          "query": "Toni Morrison Beloved trauma",
+          "status": "ok",
+          "fetched": 50,
+          "seen": 100,
+          "total": 197308,
+          "message": "仍有后续结果，可继续获取。",
+          "limit": 50,
+          "next": {
+            "source": "crossref",
+            "variant": 0,
+            "token": "MzEuOTg5NDc1LDE3MjQ1MDQ2MDUwMDAsMTAuMTAwNyUyRjk3OC0zLTAzMS02NjI3Ny01Xzc=",
+            "seen": 100
+          },
+          "retry": {
+            "source": "crossref",
+            "variant": 0,
+            "token": "MzIuNDQ3MDc1LDE0MzI4Mzg3NTMwMDAsMTAuMTQzMjUlMkZtaXNzaXNzaXBwaSUyRjk3ODE2Mjg0NjAxOTMuMDAxLjAwMDE=",
+            "seen": 50
+          },
+          "capped": false,
+          "order": "题名匹配相关性"
+        },
+        {
+          "key": "openaire:0",
+          "source": "openaire",
+          "variant": 0,
+          "query": "Toni Morrison Beloved trauma",
+          "status": "ok",
+          "fetched": 50,
+          "seen": 100,
+          "total": 100,
+          "message": "已到本次查询的末页；不代表全部相关研究。",
+          "limit": 50,
+          "next": null,
+          "retry": {
+            "source": "openaire",
+            "variant": 0,
+            "token": "2",
+            "seen": 50
+          },
+          "capped": false,
+          "order": "来源相关性"
+        },
+        {
+          "key": "doaj:0",
+          "source": "doaj",
+          "variant": 0,
+          "query": "Toni Morrison Beloved trauma",
+          "status": "ok",
+          "fetched": 6,
+          "seen": 6,
+          "total": 6,
+          "message": "已到本次查询的末页；不代表全部相关研究。",
+          "limit": 50,
+          "next": null,
+          "retry": {
+            "source": "doaj",
+            "variant": 0,
+            "token": "",
+            "seen": 0
+          },
+          "capped": false,
+          "order": "来源默认匹配顺序"
+        },
+        {
+          "key": "openalex:0",
+          "source": "openalex",
+          "variant": 0,
+          "query": "Toni Morrison Beloved trauma",
+          "status": "ok",
+          "fetched": 50,
+          "seen": 100,
+          "total": 1631,
+          "message": "仍有后续结果，可继续获取。",
+          "limit": 50,
+          "next": {
+            "source": "openalex",
+            "variant": 0,
+            "token": "IlszNi41ODU3NTQsIDEwNDEzNzkyMDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XMTI4ODkwMjQyJ10i",
+            "seen": 100
+          },
+          "retry": {
+            "source": "openalex",
+            "variant": 0,
+            "token": "Ils1Mi4yNjMxNzIsIDE2MjI5Mzc2MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XMzE3MDYxNzEzOSddIg==",
+            "seen": 50
+          },
+          "capped": false,
+          "order": "来源相关性（含引用量因素）"
+        }
+      ],
+      "counts": {
+        "crossref": {
+          "retrieved": 95,
+          "uniqueInRetrieved": 85
+        },
+        "openaire": {
+          "retrieved": 100,
+          "uniqueInRetrieved": 80
+        },
+        "doaj": {
+          "retrieved": 6,
+          "uniqueInRetrieved": 3
+        },
+        "openalex": {
+          "retrieved": 99,
+          "uniqueInRetrieved": 82
+        }
+      },
+      "known": [
+        {
+          "id": "morrison-memory-2012",
+          "doi": "10.1080/18125441.2012.747759",
+          "firstPageSources": [],
+          "foundSources": []
+        },
+        {
+          "id": "morrison-trauma-2021",
+          "doi": "10.1017/9781108763691.007",
+          "firstPageSources": [],
+          "foundSources": []
+        }
+      ],
+      "addedBeyondCrossref": 177,
+      "addedExamples": [
+        {
+          "title": "Vers une postmémoire de la traite et de l’esclavage ?",
+          "doi": "10.4000/carnets.2188",
+          "url": "https://journals.openedition.org/carnets/2188",
+          "sources": [
+            "doaj",
+            "openaire"
+          ]
+        },
+        {
+          "title": "Spectrality in the Novels of Toni Morrison",
+          "doi": "10.2307/jj.28248914",
+          "url": "https://openalex.org/W572585790",
+          "sources": [
+            "openalex"
+          ]
+        },
+        {
+          "title": "Beloved                     de Toni Morrison : le paradoxe d’une écriture de l’indicible",
+          "doi": "10.7202/1125201ar",
+          "url": "https://doi.org/10.7202/1125201ar",
+          "sources": [
+            "openaire"
+          ]
+        }
+      ]
+    },
+    {
+      "input": {
+        "query": "Toni Morrison",
+        "work": "Beloved",
+        "topic": "maternal",
+        "sources": [
+          "crossref",
+          "openaire",
+          "doaj",
+          "openalex"
+        ]
+      },
+      "records": 212,
+      "reports": [
+        {
+          "key": "crossref:0",
+          "source": "crossref",
+          "variant": 0,
+          "query": "Toni Morrison Beloved maternal",
+          "status": "ok",
+          "fetched": 50,
+          "seen": 100,
+          "total": 190372,
+          "message": "仍有后续结果，可继续获取。",
+          "limit": 50,
+          "next": {
+            "source": "crossref",
+            "variant": 0,
+            "token": "MzEuNjE5NTUzLDExNDUzMjU3OTUwMDAsMTAuMjMwNyUyRjMwNDE4OTc=",
+            "seen": 100
+          },
+          "retry": {
+            "source": "crossref",
+            "variant": 0,
+            "token": "MzIuNDAzMTIsMTU4MTA4MjgxNjAwMCwxMC4xMDkzJTJGYWNyZWYlMkY5NzgwMTk1MzAxNzMxLjAxMy4zNDU5Ng==",
+            "seen": 50
+          },
+          "capped": false,
+          "order": "题名匹配相关性"
+        },
+        {
+          "key": "openaire:0",
+          "source": "openaire",
+          "variant": 0,
+          "query": "Toni Morrison Beloved maternal",
+          "status": "ok",
+          "fetched": 19,
+          "seen": 19,
+          "total": 19,
+          "message": "已到本次查询的末页；不代表全部相关研究。",
+          "limit": 50,
+          "next": null,
+          "retry": {
+            "source": "openaire",
+            "variant": 0,
+            "token": "",
+            "seen": 0
+          },
+          "capped": false,
+          "order": "来源相关性"
+        },
+        {
+          "key": "doaj:0",
+          "source": "doaj",
+          "variant": 0,
+          "query": "Toni Morrison Beloved maternal",
+          "status": "ok",
+          "fetched": 2,
+          "seen": 2,
+          "total": 2,
+          "message": "已到本次查询的末页；不代表全部相关研究。",
+          "limit": 50,
+          "next": null,
+          "retry": {
+            "source": "doaj",
+            "variant": 0,
+            "token": "",
+            "seen": 0
+          },
+          "capped": false,
+          "order": "来源默认匹配顺序"
+        },
+        {
+          "key": "openalex:0",
+          "source": "openalex",
+          "variant": 0,
+          "query": "Toni Morrison Beloved maternal",
+          "status": "ok",
+          "fetched": 50,
+          "seen": 100,
+          "total": 816,
+          "message": "仍有后续结果，可继续获取。",
+          "limit": 50,
+          "next": {
+            "source": "openalex",
+            "variant": 0,
+            "token": "IlsxMy4xMTc1Nzg1LCA5NzU2Mjg4MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XNTMzMDEzNDYnXSI=",
+            "seen": 100
+          },
+          "retry": {
+            "source": "openalex",
+            "variant": 0,
+            "token": "IlszMS44MDE2NDEsIDE1NjU1NjgwMDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XMjUxODg0NDU5NSddIg==",
+            "seen": 50
+          },
+          "capped": false,
+          "order": "来源相关性（含引用量因素）"
+        }
+      ],
+      "counts": {
+        "crossref": {
+          "retrieved": 100,
+          "uniqueInRetrieved": 95
+        },
+        "openaire": {
+          "retrieved": 19,
+          "uniqueInRetrieved": 16
+        },
+        "doaj": {
+          "retrieved": 2,
+          "uniqueInRetrieved": 1
+        },
+        "openalex": {
+          "retrieved": 100,
+          "uniqueInRetrieved": 93
+        }
+      },
+      "known": [
+        {
+          "id": "morrison-maternal-1993",
+          "doi": "10.1632/462616",
+          "firstPageSources": [
+            "openalex",
+            "openaire"
+          ],
+          "foundSources": [
+            "openalex",
+            "openaire"
+          ]
+        }
+      ],
+      "addedBeyondCrossref": 112,
+      "addedExamples": [
+        {
+          "title": "Glimpses of self-alienation in Tony Morris novel ‘Beloved’",
+          "doi": "10.59231/sari7614",
+          "url": "https://doi.org/10.59231/sari7614",
+          "sources": [
+            "openaire"
+          ]
+        },
+        {
+          "title": "Giving Body to the Word: The Maternal Symbolic in Toni Morrison's Beloved",
+          "doi": "10.1632/462616",
+          "url": "https://openalex.org/W2069576159",
+          "sources": [
+            "openalex",
+            "openaire"
+          ]
+        },
+        {
+          "title": "Glimpses of self-alienation in Tony Morris novel ‘Beloved’",
+          "doi": "10.59231//sari7614",
+          "url": "https://icert.org.in/sodha-sari-vol-2-issue-03/glimpses-of-self-alienation-in-tony-morris-novel-beloved/",
+          "sources": [
+            "doaj"
+          ]
+        }
+      ]
+    },
+    {
+      "input": {
+        "query": "Virginia Woolf",
+        "work": "Mrs Dalloway",
+        "topic": "time",
+        "sources": [
+          "crossref",
+          "openaire",
+          "doaj",
+          "openalex"
+        ]
+      },
+      "records": 288,
+      "reports": [
+        {
+          "key": "crossref:0",
+          "source": "crossref",
+          "variant": 0,
+          "query": "Virginia Woolf Mrs Dalloway time",
+          "status": "ok",
+          "fetched": 50,
+          "seen": 100,
+          "total": 1711508,
+          "message": "仍有后续结果，可继续获取。",
+          "limit": 50,
+          "next": {
+            "source": "crossref",
+            "variant": 0,
+            "token": "MzEuOTA0MDI4LDE3MzYyNTA0MTEwMDAsMTAuMjEyNzUlMkZzcjI0MTIzMDE5MTkwNA==",
+            "seen": 100
+          },
+          "retry": {
+            "source": "crossref",
+            "variant": 0,
+            "token": "MzUuMTI2NjQsMTc2MDc5OTY3NzAwMCwxMC4xMDA3JTJGOTc4LTk4MS05Ni03MDU1LTBfMw==",
+            "seen": 50
+          },
+          "capped": false,
+          "order": "题名匹配相关性"
+        },
+        {
+          "key": "openaire:0",
+          "source": "openaire",
+          "variant": 0,
+          "query": "Virginia Woolf Mrs Dalloway time",
+          "status": "ok",
+          "fetched": 50,
+          "seen": 100,
+          "total": 132,
+          "message": "仍有后续结果，可继续获取。",
+          "limit": 50,
+          "next": {
+            "source": "openaire",
+            "variant": 0,
+            "token": "3",
+            "seen": 100
+          },
+          "retry": {
+            "source": "openaire",
+            "variant": 0,
+            "token": "2",
+            "seen": 50
+          },
+          "capped": false,
+          "order": "来源相关性"
+        },
+        {
+          "key": "doaj:0",
+          "source": "doaj",
+          "variant": 0,
+          "query": "Virginia Woolf Mrs Dalloway time",
+          "status": "ok",
+          "fetched": 12,
+          "seen": 12,
+          "total": 12,
+          "message": "已到本次查询的末页；不代表全部相关研究。",
+          "limit": 50,
+          "next": null,
+          "retry": {
+            "source": "doaj",
+            "variant": 0,
+            "token": "",
+            "seen": 0
+          },
+          "capped": false,
+          "order": "来源默认匹配顺序"
+        },
+        {
+          "key": "openalex:0",
+          "source": "openalex",
+          "variant": 0,
+          "query": "Virginia Woolf Mrs Dalloway time",
+          "status": "ok",
+          "fetched": 50,
+          "seen": 100,
+          "total": 2242,
+          "message": "仍有后续结果，可继续获取。",
+          "limit": 50,
+          "next": {
+            "source": "openalex",
+            "variant": 0,
+            "token": "Ils0NS4xNzMzNTUsIDE0ODMyMjg4MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XMjc4NDk4NTEyMyddIg==",
+            "seen": 100
+          },
+          "retry": {
+            "source": "openalex",
+            "variant": 0,
+            "token": "Ils2OS4xMDc1NiwgMTMzMDU2MDAwMDAwMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1cxOTk3NDIyNzYwJ10i",
+            "seen": 50
+          },
+          "capped": false,
+          "order": "来源相关性（含引用量因素）"
+        }
+      ],
+      "counts": {
+        "crossref": {
+          "retrieved": 100,
+          "uniqueInRetrieved": 94
+        },
+        "openaire": {
+          "retrieved": 99,
+          "uniqueInRetrieved": 77
+        },
+        "doaj": {
+          "retrieved": 12,
+          "uniqueInRetrieved": 8
+        },
+        "openalex": {
+          "retrieved": 100,
+          "uniqueInRetrieved": 87
+        }
+      },
+      "known": [
+        {
+          "id": "woolf-time-2016",
+          "doi": "10.7764/esla.62185",
+          "firstPageSources": [
+            "openaire",
+            "crossref"
+          ],
+          "foundSources": [
+            "openaire",
+            "crossref"
+          ]
+        },
+        {
+          "id": "woolf-temporality-2015",
+          "doi": "10.1111/hith.10738",
+          "firstPageSources": [
+            "openalex"
+          ],
+          "foundSources": [
+            "openalex",
+            "openaire"
+          ]
+        }
+      ],
+      "addedBeyondCrossref": 188,
+      "addedExamples": [
+        {
+          "title": "Mrs. Dalloway como máquina de guerra. Una introducción",
+          "doi": "",
+          "url": "http://revistes.ub.edu/index.php/lectora/article/view/7084",
+          "sources": [
+            "doaj"
+          ]
+        },
+        {
+          "title": "Between the Acts",
+          "doi": "",
+          "url": "https://openalex.org/W1801089575",
+          "sources": [
+            "openalex"
+          ]
+        },
+        {
+          "title": "Mrs Dalloway and the finite transcendental: existence, time and transcendence in Woolf, Husserl and Derrida",
+          "doi": "",
+          "url": "https://repository.londonmet.ac.uk/7439/",
+          "sources": [
+            "openaire"
+          ]
+        }
+      ]
+    },
+    {
+      "input": {
+        "query": "Franz Kafka",
+        "work": "Metamorphosis",
+        "topic": "abjection",
+        "sources": [
+          "crossref",
+          "openaire",
+          "doaj",
+          "openalex"
+        ]
+      },
+      "records": 194,
+      "reports": [
+        {
+          "key": "crossref:0",
+          "source": "crossref",
+          "variant": 0,
+          "query": "Franz Kafka Metamorphosis abjection",
+          "status": "ok",
+          "fetched": 50,
+          "seen": 100,
+          "total": 36675,
+          "message": "仍有后续结果，可继续获取。",
+          "limit": 50,
+          "next": {
+            "source": "crossref",
+            "variant": 0,
+            "token": "MjguMzc0NDAzLDE3MDI2MDc1MTcwMDAsMTAuMTE2MyUyRjk3ODkwMDQ2NTc1OTVfMDEz",
+            "seen": 100
+          },
+          "retry": {
+            "source": "crossref",
+            "variant": 0,
+            "token": "MjkuNzU0NzE1LDE1NTk3NjY1NzMwMDAsMTAuMjMwNyUyRmouY3R0MTdtdmhxcC4xNA==",
+            "seen": 50
+          },
+          "capped": false,
+          "order": "题名匹配相关性"
+        },
+        {
+          "key": "openaire:0",
+          "source": "openaire",
+          "variant": 0,
+          "query": "Franz Kafka Metamorphosis abjection",
+          "status": "ok",
+          "fetched": 0,
+          "seen": 0,
+          "total": 0,
+          "message": "已到本次查询的末页；不代表全部相关研究。",
+          "limit": 50,
+          "next": null,
+          "retry": {
+            "source": "openaire",
+            "variant": 0,
+            "token": "",
+            "seen": 0
+          },
+          "capped": false,
+          "order": "来源相关性"
+        },
+        {
+          "key": "doaj:0",
+          "source": "doaj",
+          "variant": 0,
+          "query": "Franz Kafka Metamorphosis abjection",
+          "status": "ok",
+          "fetched": 0,
+          "seen": 0,
+          "total": 0,
+          "message": "已到本次查询的末页；不代表全部相关研究。",
+          "limit": 50,
+          "next": null,
+          "retry": {
+            "source": "doaj",
+            "variant": 0,
+            "token": "",
+            "seen": 0
+          },
+          "capped": false,
+          "order": "来源默认匹配顺序"
+        },
+        {
+          "key": "openalex:0",
+          "source": "openalex",
+          "variant": 0,
+          "query": "Franz Kafka Metamorphosis abjection",
+          "status": "ok",
+          "fetched": 50,
+          "seen": 100,
+          "total": 108,
+          "message": "仍有后续结果，可继续获取。",
+          "limit": 50,
+          "next": {
+            "source": "openalex",
+            "variant": 0,
+            "token": "IlswLjMzNDMyOTk2LCAxNjA0MTg4ODAwMDAwLCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzcxMzI5MTc1ODcnXSI=",
+            "seen": 100
+          },
+          "retry": {
+            "source": "openalex",
+            "variant": 0,
+            "token": "IlsxLjUzMTU1MTIsIDE0MjAwNzA0MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XMjk0OTcwNDk1NCddIg==",
+            "seen": 50
+          },
+          "capped": false,
+          "order": "来源相关性（含引用量因素）"
+        }
+      ],
+      "counts": {
+        "crossref": {
+          "retrieved": 100,
+          "uniqueInRetrieved": 99
+        },
+        "openaire": {
+          "retrieved": 0,
+          "uniqueInRetrieved": 0
+        },
+        "doaj": {
+          "retrieved": 0,
+          "uniqueInRetrieved": 0
+        },
+        "openalex": {
+          "retrieved": 95,
+          "uniqueInRetrieved": 94
+        }
+      },
+      "known": [
+        {
+          "id": "kafka-abjection-2019",
+          "doi": "10.1080/10436928.2019.1673022",
+          "firstPageSources": [],
+          "foundSources": []
+        }
+      ],
+      "addedBeyondCrossref": 94,
+      "addedExamples": [
+        {
+          "title": "Animal Fables after Darwin",
+          "doi": "10.1017/9781108552394",
+          "url": "https://openalex.org/W4237950226",
+          "sources": [
+            "openalex"
+          ]
+        },
+        {
+          "title": "Mysterious Illnesses of Human Commodities in Woody Allen and Franz Kafka",
+          "doi": "10.4148/2334-4415.1438",
+          "url": "https://openalex.org/W2044871405",
+          "sources": [
+            "openalex"
+          ]
+        },
+        {
+          "title": "In 'Descent' Proposal: Pathologies of Embodiment in Nietzsche, Kafka, and Foucault",
+          "doi": "10.22439/fs.v0i3.871",
+          "url": "https://openalex.org/W4232256443",
+          "sources": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "input": {
+        "query": "Franz Kafka",
+        "work": "Metamorphosis",
+        "topic": "alienation",
+        "sources": [
+          "crossref",
+          "openaire",
+          "doaj",
+          "openalex"
+        ]
+      },
+      "records": 218,
+      "reports": [
+        {
+          "key": "crossref:0",
+          "source": "crossref",
+          "variant": 0,
+          "query": "Franz Kafka Metamorphosis alienation",
+          "status": "ok",
+          "fetched": 50,
+          "seen": 100,
+          "total": 45393,
+          "message": "仍有后续结果，可继续获取。",
+          "limit": 50,
+          "next": {
+            "source": "crossref",
+            "variant": 0,
+            "token": "MjguNDEzNTkzLDE2NDkyMzY4MjIwMDAsMTAuMTUxNSUyRjk3ODE0NzQ0MjM2NTYtMDE3",
+            "seen": 100
+          },
+          "retry": {
+            "source": "crossref",
+            "variant": 0,
+            "token": "MjkuNzY2MTU1LDE2MTQ3ODA1NTIwMDAsMTAuMzkxNyUyRmRlYy5sYWhpci4yMDEwLjAx",
+            "seen": 50
+          },
+          "capped": false,
+          "order": "题名匹配相关性"
+        },
+        {
+          "key": "openaire:0",
+          "source": "openaire",
+          "variant": 0,
+          "query": "Franz Kafka Metamorphosis alienation",
+          "status": "ok",
+          "fetched": 38,
+          "seen": 38,
+          "total": 38,
+          "message": "已到本次查询的末页；不代表全部相关研究。",
+          "limit": 50,
+          "next": null,
+          "retry": {
+            "source": "openaire",
+            "variant": 0,
+            "token": "",
+            "seen": 0
+          },
+          "capped": false,
+          "order": "来源相关性"
+        },
+        {
+          "key": "doaj:0",
+          "source": "doaj",
+          "variant": 0,
+          "query": "Franz Kafka Metamorphosis alienation",
+          "status": "ok",
+          "fetched": 5,
+          "seen": 5,
+          "total": 5,
+          "message": "已到本次查询的末页；不代表全部相关研究。",
+          "limit": 50,
+          "next": null,
+          "retry": {
+            "source": "doaj",
+            "variant": 0,
+            "token": "",
+            "seen": 0
+          },
+          "capped": false,
+          "order": "来源默认匹配顺序"
+        },
+        {
+          "key": "openalex:0",
+          "source": "openalex",
+          "variant": 0,
+          "query": "Franz Kafka Metamorphosis alienation",
+          "status": "ok",
+          "fetched": 50,
+          "seen": 100,
+          "total": 443,
+          "message": "仍有后续结果，可继续获取。",
+          "limit": 50,
+          "next": {
+            "source": "openalex",
+            "variant": 0,
+            "token": "IlsxMC4xODI5NjYsIDE1NzA1NzkyMDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XMjk5MTYzMDk1MCddIg==",
+            "seen": 100
+          },
+          "retry": {
+            "source": "openalex",
+            "variant": 0,
+            "token": "IlsxNy4xNTIzNTEsIDE2ODEzNDQwMDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XNDM5MzAwODg2NCddIg==",
+            "seen": 50
+          },
+          "capped": false,
+          "order": "来源相关性（含引用量因素）"
+        }
+      ],
+      "counts": {
+        "crossref": {
+          "retrieved": 95,
+          "uniqueInRetrieved": 89
+        },
+        "openaire": {
+          "retrieved": 38,
+          "uniqueInRetrieved": 27
+        },
+        "doaj": {
+          "retrieved": 5,
+          "uniqueInRetrieved": 3
+        },
+        "openalex": {
+          "retrieved": 98,
+          "uniqueInRetrieved": 84
+        }
+      },
+      "known": [
+        {
+          "id": "kafka-alienation-2017",
+          "doi": "10.22146/poetika.v5i2.27100",
+          "firstPageSources": [
+            "openalex"
+          ],
+          "foundSources": [
+            "openalex"
+          ]
+        }
+      ],
+      "addedBeyondCrossref": 123,
+      "addedExamples": [
+        {
+          "title": "Reification, Alienation and Franz Kafka novel (The Metamorphosis)",
+          "doi": "10.13140/rg.2.2.19938.25289",
+          "url": "https://dx.doi.org/10.13140/rg.2.2.19938.25289",
+          "sources": [
+            "openaire"
+          ]
+        },
+        {
+          "title": "Alienation in Kafka’s the Metamorphosis (on Stage): From Steven Berkoff’s Vision to Lemn Sissay’s Interpretation",
+          "doi": "10.26650/litera2024-1607655",
+          "url": "https://dergipark.org.tr/en/download/article-file/4468597",
+          "sources": [
+            "doaj"
+          ]
+        },
+        {
+          "title": "Franz Kafka, The Jewish Patient",
+          "doi": "10.4324/9780203760482",
+          "url": "https://openalex.org/W1563119524",
+          "sources": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "input": {
+        "query": "Virginia Woolf",
+        "work": "",
+        "topic": "aesthetic",
+        "sources": [
+          "crossref",
+          "openaire",
+          "doaj",
+          "openalex"
+        ]
+      },
+      "records": 307,
+      "reports": [
+        {
+          "key": "crossref:0",
+          "source": "crossref",
+          "variant": 0,
+          "query": "Virginia Woolf aesthetic",
+          "status": "ok",
+          "fetched": 50,
+          "seen": 100,
+          "total": 84653,
+          "message": "仍有后续结果，可继续获取。",
+          "limit": 50,
+          "next": {
+            "source": "crossref",
+            "variant": 0,
+            "token": "MjguMDQ1NDQsMTMzNzEyNTQ0MDAwMCwxMC4zMzY2JTJGZWRpbmJ1cmdoJTJGOTc4MDc0ODYyNDM0OC4wMDEuMDAwMQ==",
+            "seen": 100
+          },
+          "retry": {
+            "source": "crossref",
+            "variant": 0,
+            "token": "MjkuMDUwNjc0LDE0NjM4MDExOTEwMDAsMTAuMTA1NyUyRjk3ODE0MDM5MTkzNjZfNQ==",
+            "seen": 50
+          },
+          "capped": false,
+          "order": "题名匹配相关性"
+        },
+        {
+          "key": "openaire:0",
+          "source": "openaire",
+          "variant": 0,
+          "query": "Virginia Woolf aesthetic",
+          "status": "ok",
+          "fetched": 50,
+          "seen": 100,
+          "total": 370,
+          "message": "仍有后续结果，可继续获取。",
+          "limit": 50,
+          "next": {
+            "source": "openaire",
+            "variant": 0,
+            "token": "3",
+            "seen": 100
+          },
+          "retry": {
+            "source": "openaire",
+            "variant": 0,
+            "token": "2",
+            "seen": 50
+          },
+          "capped": false,
+          "order": "来源相关性"
+        },
+        {
+          "key": "doaj:0",
+          "source": "doaj",
+          "variant": 0,
+          "query": "Virginia Woolf aesthetic",
+          "status": "ok",
+          "fetched": 28,
+          "seen": 28,
+          "total": 28,
+          "message": "已到本次查询的末页；不代表全部相关研究。",
+          "limit": 50,
+          "next": null,
+          "retry": {
+            "source": "doaj",
+            "variant": 0,
+            "token": "",
+            "seen": 0
+          },
+          "capped": false,
+          "order": "来源默认匹配顺序"
+        },
+        {
+          "key": "openalex:0",
+          "source": "openalex",
+          "variant": 0,
+          "query": "Virginia Woolf aesthetic",
+          "status": "ok",
+          "fetched": 50,
+          "seen": 100,
+          "total": 8183,
+          "message": "仍有后续结果，可继续获取。",
+          "limit": 50,
+          "next": {
+            "source": "openalex",
+            "variant": 0,
+            "token": "Ils2MS44MzQ4NywgMTY0NTQ4ODAwMDAwMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1c0MjkzMjI3ODk3J10i",
+            "seen": 100
+          },
+          "retry": {
+            "source": "openalex",
+            "variant": 0,
+            "token": "IlsxMDEuMDQwNjYsIDExMTc1ODQwMDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XMjA1MzM4OTQ2NCddIg==",
+            "seen": 50
+          },
+          "capped": false,
+          "order": "来源相关性（含引用量因素）"
+        }
+      ],
+      "counts": {
+        "crossref": {
+          "retrieved": 98,
+          "uniqueInRetrieved": 96
+        },
+        "openaire": {
+          "retrieved": 100,
+          "uniqueInRetrieved": 84
+        },
+        "doaj": {
+          "retrieved": 28,
+          "uniqueInRetrieved": 26
+        },
+        "openalex": {
+          "retrieved": 100,
+          "uniqueInRetrieved": 84
+        }
+      },
+      "known": [
+        {
+          "id": "woolf-aesthetic-2002",
+          "doi": "10.18172/jes.73",
+          "firstPageSources": [
+            "doaj",
+            "openaire"
+          ],
+          "foundSources": [
+            "doaj",
+            "openaire",
+            "openalex"
+          ]
+        }
+      ],
+      "addedBeyondCrossref": 209,
+      "addedExamples": [
+        {
+          "title": "Conclusion : Mystical Contributions to a Theological Aesthetic: Virginia Woolf and Iris Murdoch",
+          "doi": "10.5040/9781472594457.ch-008",
+          "url": "https://doi.org/10.5040/9781472594457.ch-008",
+          "sources": [
+            "openaire"
+          ]
+        },
+        {
+          "title": "Contradiction and ambivalence : Virginia Woolf and the aesthetic experience in \"The Duchess and the Jeweller\"",
+          "doi": "10.18172/jes.73",
+          "url": "https://publicaciones.unirioja.es/ojs/index.php/jes/article/view/73",
+          "sources": [
+            "doaj",
+            "openaire",
+            "openalex"
+          ]
+        },
+        {
+          "title": "A Shrinking Island",
+          "doi": "10.1515/9781400825745",
+          "url": "https://openalex.org/W2799153416",
+          "sources": [
+            "openalex"
+          ]
+        }
+      ]
+    }
+  ],
+  "knownFound": 5,
+  "knownTotal": 8
+}

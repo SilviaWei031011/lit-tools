@@ -12,21 +12,23 @@ The public site has no app-owned accounts or database and does not call an LLM. 
 
 ## Local site configuration
 
-`npm ci && npm run dev` starts the development server. Copy `.env.example` to `.dev.vars` for optional local Worker secrets. Secrets are ignored by Git. All three providers support some anonymous access, subject to their current access policies. Keys increase reliability or budget; they are not required from site visitors.
+`npm ci && npm run dev` starts the development server. Copy `.env.example` to `.dev.vars` for optional local Worker secrets. Secrets are ignored by Git. The five providers support some anonymous access, subject to their current access policies. Keys increase reliability or budget; they are not required from site visitors.
 
-| Server variable | Purpose |
-| --- | --- |
+| Server variable    | Purpose                                                        |
+| ------------------ | -------------------------------------------------------------- |
 | `OPENALEX_API_KEY` | Optional OpenAlex account budget; sent as Bearer authorization |
-| `CROSSREF_MAILTO` | Optional real maintainer contact for Crossref polite requests |
-| `S2_API_KEY` | Optional Semantic Scholar Graph API access; sent as x-api-key |
+| `CROSSREF_MAILTO`  | Optional real maintainer contact for Crossref polite requests  |
+| `S2_API_KEY`       | Optional Semantic Scholar Graph API access; sent as x-api-key  |
 
 For Python, set these as shell environment variables. LLM variables and `config.yaml` apply only to local Python AI utilities.
 
 ## Capacity and privacy
 
-The endpoint accepts at most 4 KiB JSON, a 1–200 character query and 1–3 allowlisted sources. It fetches at most 100 records per source. There is no unbounded pagination, arbitrary-URL proxy or AI billing endpoint.
+The endpoint accepts at most 24 KiB JSON, a 1–200 character primary query, optional work/topic and publication years, up to two alternative writer/work combinations, and 1–5 allowlisted sources. Initial queries request 50 records per source/combination. A continuation request fetches exactly one source/combination page, from a validated opaque cursor or numeric offset; it never accepts arbitrary URLs. DOAJ and Semantic Scholar are capped at their 1,000-result discovery windows; this implementation uses OpenAIRE numbered pages up to 10,000. Crossref and OpenAlex use cursor paging. These limits are visible and are not completeness claims.
 
-Each Worker isolate maintains at most 64 cached queries for up to five minutes (15 seconds when a source fails), coalesces duplicate in-flight queries, and admits a new unique search at most once per 1.1 seconds with at most four pending searches. These are **per-isolate controls, not a globally enforced quota**. Cache and runtime logs may be transiently handled by the hosting provider. The application does not persist user search history or analytics. Search terms are sent to selected providers.
+Each Worker isolate holds up to 24 response cache entries / 4,000 cached records, plus up to 60 source cache entries / 1,500 records. Successes are cached for five minutes; failures for 15 seconds. Duplicate in-flight requests are coalesced. The route admits a new unique request at most once per 1.1 seconds with at most four pending searches. DOAJ calls are spaced by at least 550 ms within an isolate. Anonymous OpenAIRE calls are conservatively capped at 55 per hour within an isolate, below its documented anonymous budget of 60 per hour. All these are **per-isolate controls, not globally enforced quotas**; shared outbound IPs, other isolates and other clients can still cause upstream limits.
+
+Search terms go to selected providers. The application does not persist history or analytics. User-imported RIS/BibTeX is parsed only in the browser (2 MB / 2,000 records maximum), with no file uploads, TeX execution, or abstract/full-text import. Imports remain when changing a query, and are cleared by reload or the clear control. Their data is not part of a deployment.
 
 For a heavily used public deployment, add host-level global rate limiting or a shared quota store and arrange suitable upstream budgets. Crossref search/list limits differ from single-record limits; refer to current upstream response headers and documentation. Do not use repeated retries to evade a quota. Current public searches return a useful partial response on a 429; visitors can follow original-source links or try again later.
 
@@ -40,4 +42,4 @@ GitHub Pages alone cannot host the server-side aggregation endpoint. A source pu
 
 ## Release checks
 
-Run `npm test`, `npm run typecheck`, `npm run build`, `npm audit`, Python regression tests and a clean wheel installation. Recreate notices with `node scripts/dependency-notices.mjs` after a dependency change. Verify `GET /api/health`, a genuine search, source-failure handling and public access after deployment. Never place local outputs, config, secrets, credentials or private notebooks into the repository or deployment archive.
+Run `npm test`, `npm run typecheck`, `npm run lint` and `npm run build`. Run the live benchmark after provider/query changes; see BENCHMARK.md. Run dependency audit after dependency changes, and Python regression tests / clean wheel installation after Python changes. Recreate notices with `node scripts/dependency-notices.mjs` after a dependency change. Verify `GET /api/health`, a genuine search, source-failure handling and public access after deployment. Never place local outputs, config, secrets, credentials or private notebooks into the repository or deployment archive.
