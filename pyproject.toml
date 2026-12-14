@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "littools"
 version = "0.2.0"
 description = "Cross-source bibliographic discovery for literary research"
-authors = [{ name = "QronG" }, { name = "LitTools contributors" }]
+authors = [{ name = "Yushan Wei" }]
 license = "MIT"
 readme = "README.md"
 requires-python = ">=3.10"
